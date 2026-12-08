@@ -27,6 +27,7 @@ pilot_run:   # 2026-12-07 沙箱整册首跑（guji_default 全步到 decide_gat
   "100": {pages: 233, cells: 37660, admit: "98.27%", body: "98.27%", pending: 652, low_pages: "p62 卷首印章（47 格 occluded）", seg_check: "需钉子 201 列、看图 23 列、cv丢笔 2 列"}
   exit: "第一步出口（整册 ≥90%、正文页 ≥95%）：001、003、100 过；062 表页未处理"
 dashboard:
+  policy: "第二步全自动接力（Sheldon 12-07 契约）：G1 后 正式跑→推包→标 main→出首批快审页，不再等用户点头；标 main 是默认操作；上站（G2）才问"
   stage: "1c 全书登记＋书影已完；1f 借库首跑（沙箱）已做；等用户定先行册、出快审页"
   next: "出快审页（1f 第 2–5 步）、表页看图核与 table_cols、corpus 钉号"
   block:
